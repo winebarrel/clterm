@@ -5,7 +5,7 @@ go 1.26
 require (
 	github.com/aws/aws-sdk-go-v2 v1.51.0
 	github.com/aws/aws-sdk-go-v2/config v1.34.1
-	github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.94.1
+	github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.95.0
 	github.com/aws/aws-sdk-go-v2/service/sts v1.57.1
 	github.com/gorilla/websocket v1.5.3
 )
