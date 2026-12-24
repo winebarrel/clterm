@@ -14,8 +14,8 @@ github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.18 h1:L2IWjWujCWZViuktoi
 github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.18/go.mod h1:M1YiJY9APHQWNsbfZ5P19+VU1pLgOUQUaMavXhYDauk=
 github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.18 h1:YdBLIpzOM6iZenOVQTQLnu9MwsK9ljCL1RCiDqcRo3s=
 github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.18/go.mod h1:VZtUuyLKuy3LQ5NYtFSwMWzMM8SDlH79xqdBfXxAjOQ=
-github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.94.1 h1:ADw5zdz1AiL/JXVS6IcgNWu69qG9gZIV2tFoXv+9UYE=
-github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.94.1/go.mod h1:oOF+6edNhHYI4TqyoU2YSbRZr4J0ODvHDHhCyyX3ncE=
+github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.95.0 h1:Lgra2P4a2B4hAXwN7Uy+BQKQqK+oGgZwp8v/2b7PpAo=
+github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.95.0/go.mod h1:oOF+6edNhHYI4TqyoU2YSbRZr4J0ODvHDHhCyyX3ncE=
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.30 h1:ZrsFSbUpTiUhlYvHstNF7CGlIuf4Xq0aweGMkX3n5FA=
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.30/go.mod h1:ktt5p3cqKhyvojUvP74pJKzVXuuPPbdfyfjgnNJhg74=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.18 h1:hprvEddInvMTNCdcFetnb5zKeP1Tx2AzsdXfteBOReg=
